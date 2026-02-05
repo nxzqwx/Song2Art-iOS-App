@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>We need access to your files to import songs for analysis.</string>
+    <key>NSAppleMusicUsageDescription</key>
+    <string>We need access to play imported songs for analysis purposes.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>We need access to your photo library to save your generated artworks.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>We need access to your photo library to view saved artworks.</string>
+</dict>
+</plist>
